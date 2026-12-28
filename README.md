@@ -66,13 +66,3 @@ Desafio da DIO usando um agente de IA para estudar, praticar e planejar a carrei
 </table>
 
 ---
-
-## 📊 Estatísticas
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cassiuss17&layout=compact&locale=pt-br&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="" />
-
-</div>
