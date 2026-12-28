@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Cassiano+%F0%9F%91%8B;Do+front-end+ao+back-end;Sempre+aprendendo+algo+novo" alt="Apresentação animada" />
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cassiano-morais-205767177/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/casssiano_morais/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cassianojobs@gmail.com)
 [![Escrever pelo Gmail](https://img.shields.io/badge/Escrever_pelo_Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=cassianojobs@gmail.com&su=Contato%20pelo%20GitHub)
