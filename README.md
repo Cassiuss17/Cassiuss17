@@ -55,7 +55,7 @@ Site informativo sobre violões, com tipos de instrumento, cuidados e formulári
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [DIO Agent na Prática](https://github.com/Cassiuss17/Dio-agent-na-pratica.)
+### 🤖 [Estoque Fullstack][(https://github.com/Cassiuss17/estoque-fullstack.git)]
 
 Desafio da DIO usando um agente de IA para estudar, praticar e planejar a carreira.
 
