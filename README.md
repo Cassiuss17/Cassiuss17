@@ -55,11 +55,11 @@ Site informativo sobre violões, com tipos de instrumento, cuidados e formulári
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [Estoque Fullstack][(https://github.com/Cassiuss17/estoque-fullstack.git)]
+### 🤖 [Estoque Fullstack](https://github.com/Cassiuss17/estoque-fullstack.git)
 
-Desafio da DIO usando um agente de IA para estudar, praticar e planejar a carreira.
+Projeto para gerenciamento de Estoque em empresas.
 
-`DIO` `IA`
+`Estoque` `Empresas`
 
 </td>
 </tr>
