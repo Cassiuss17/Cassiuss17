@@ -59,7 +59,7 @@ Site informativo sobre violões, com tipos de instrumento, cuidados e formulári
 
 Projeto para gerenciamento de Estoque em empresas.
 
-`Estoque` `Empresas`
+`Vue 3` `Node.js` `MySQL`
 
 </td>
 </tr>
